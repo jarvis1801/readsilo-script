@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 2,
+  "versionCode": 9,
+  "version": "0.19.13-9",
+  "upstreamDefuddleVersion": "0.19.13",
+  "minBridgeVersion": 2,
+  "core": {
+    "file": "defuddle.js",
+    "sha256": "ce3f7e52fd7f6b3ff5902490079781943ae6fc779731f5864af38a6d573916a9",
+    "sizeBytes": 350203,
+    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/defuddle.js?v=ce3f7e52fd7f"
+  },
+  "extractor": {
+    "file": "rs-extractor.js",
+    "sha256": "d0e6e009af9d5750eeaf119d7e87df4f8e0f2d6557d646d92e255060e5399960",
+    "sizeBytes": 54339,
+    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-extractor.js?v=d0e6e009af9d"
+  },
+  "adapters": [
+    {
+      "id": "notion",
+      "file": "rs-adapters/notion.js",
+      "sha256": "0407a279fb93159a8c36b59189184fd9e27c6440d5af924d12789f4cea32f316",
+      "sizeBytes": 19273,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/notion.js?v=0407a279fb93",
+      "domains": [
+        "notion.site",
+        "notion.so"
+      ],
+      "domMarkers": [
+        "#notion-app"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "reddit",
+      "file": "rs-adapters/reddit.js",
+      "sha256": "ab65b1d0922cc617ab792924ca14ac2eb95e54c4da8e4be8aa5a1066cc397332",
+      "sizeBytes": 11279,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/reddit.js?v=ab65b1d0922c",
+      "domains": [
+        "reddit.com",
+        "redd.it"
+      ],
+      "domMarkers": [
+        "shreddit-post"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "forum",
+      "file": "rs-adapters/forum.js",
+      "sha256": "53048bcf7433e4670ce312bfd5f043e7da0c889dd5ffea7e14e3437ab633ca62",
+      "sizeBytes": 7378,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/forum.js?v=53048bcf7433",
+      "domains": [
+        "lihkg.com",
+        "hkgolden.com",
+        "discuss.com.hk",
+        "uwants.com"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
+    },
+    {
+      "id": "forem",
+      "file": "rs-adapters/forem.js",
+      "sha256": "318ccb729b49e3c70a538c4c82eded716c94262c9efcc850f7e9821392bc66bd",
+      "sizeBytes": 6676,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/forem.js?v=318ccb729b49",
+      "domains": [
+        "dev.to"
+      ],
+      "domMarkers": [
+        ".crayons-article__body"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "substack",
+      "file": "rs-adapters/substack.js",
+      "sha256": "310137582a3e00de1bfb04b320828c89947f15b757020b3c09007bae7226abb4",
+      "sizeBytes": 3258,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/substack.js?v=310137582a3e",
+      "domains": [
+        "substack.com"
+      ],
+      "domMarkers": [
+        "meta[name='generator'][content*='Substack' i]",
+        "link[href*='substackcdn.com']",
+        ".available-content .body.markup"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "github",
+      "file": "rs-adapters/github.js",
+      "sha256": "572e4dea476296ea3a4b0b483630eaf7dcbc75658cdc8ff56e3e9ff91b6e3231",
+      "sizeBytes": 5434,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/github.js?v=572e4dea4762",
+      "domains": [
+        "github.com"
+      ],
+      "domMarkers": [
+        "[data-testid='issue-viewer-container']",
+        ".js-discussion"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "bluesky",
+      "file": "rs-adapters/bluesky.js",
+      "sha256": "b32c04bdc7cfb5f47d2381ffc00f1efad469a6404a0e254e694cde5d4e5a0116",
+      "sizeBytes": 3947,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/bluesky.js?v=b32c04bdc7cf",
+      "domains": [
+        "bsky.app"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
+    },
+    {
+      "id": "x",
+      "file": "rs-adapters/x.js",
+      "sha256": "ee2ed69c8b87b4f8be653da1a917022811ecea11506ce1575925723eeea779d2",
+      "sizeBytes": 7741,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/x.js?v=ee2ed69c8b87",
+      "domains": [
+        "x.com",
+        "twitter.com"
+      ],
+      "domMarkers": [
+        "article[data-testid='tweet']"
+      ],
+      "alwaysLoad": false
+    },
+    {
+      "id": "threads",
+      "file": "rs-adapters/threads.js",
+      "sha256": "37b9cbe5ee8b2aa145c05e6fb5dce95ebb07d68bbf5d0fa8b697ed6925c6ed9b",
+      "sizeBytes": 3651,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo/main/rs-adapters/threads.js?v=37b9cbe5ee8b",
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
+    }
+  ],
+  "publishedAt": "2026-12-09T06:23:02.804Z",
+  "updates": [
+    {
+      "versionCode": 7,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Minor parser maintenance",
+      "publishedAtMs": 1795682802254
+    },
+    {
+      "versionCode": 8,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1796656491329
+    },
+    {
+      "versionCode": 9,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1796797382804
+    }
+  ]
+}
