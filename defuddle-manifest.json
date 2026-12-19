@@ -6,23 +6,23 @@
   "minBridgeVersion": 2,
   "core": {
     "file": "defuddle.js",
-    "sha256": "ce3f7e52fd7f6b3ff5902490079781943ae6fc779731f5864af38a6d573916a9",
-    "sizeBytes": 350203,
-    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/defuddle.js?v=ce3f7e52fd7f"
+    "sha256": "cc92f8e91ce48332d49dcc0a257b945ca6ab19c88d74c12cd7eebaf056bab1d2",
+    "sizeBytes": 350204,
+    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/defuddle.js?v=cc92f8e91ce4"
   },
   "extractor": {
     "file": "rs-extractor.js",
-    "sha256": "d0e6e009af9d5750eeaf119d7e87df4f8e0f2d6557d646d92e255060e5399960",
-    "sizeBytes": 54339,
-    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-extractor.js?v=d0e6e009af9d"
+    "sha256": "b9476566770a4b33887e43141a3f2e395c49d90d183c12ef338fc43e3b03922d",
+    "sizeBytes": 57127,
+    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-extractor.js?v=b9476566770a"
   },
   "adapters": [
     {
       "id": "notion",
       "file": "rs-adapters/notion.js",
-      "sha256": "0407a279fb93159a8c36b59189184fd9e27c6440d5af924d12789f4cea32f316",
-      "sizeBytes": 19273,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/notion.js?v=0407a279fb93",
+      "sha256": "b390b24af1f0e4b6e41888fce31fecc2d9b70205f0dc31a7ca138670c0430a23",
+      "sizeBytes": 19888,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/notion.js?v=b390b24af1f0",
       "domains": [
         "notion.site",
         "notion.so"
@@ -35,9 +35,9 @@
     {
       "id": "reddit",
       "file": "rs-adapters/reddit.js",
-      "sha256": "ab65b1d0922cc617ab792924ca14ac2eb95e54c4da8e4be8aa5a1066cc397332",
-      "sizeBytes": 11279,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/reddit.js?v=ab65b1d0922c",
+      "sha256": "a16edb96ca19fe38fce35decaf2e2296640915e0759effaee1b531ae561cf4e1",
+      "sizeBytes": 11313,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/reddit.js?v=a16edb96ca19",
       "domains": [
         "reddit.com",
         "redd.it"
@@ -50,9 +50,9 @@
     {
       "id": "forum",
       "file": "rs-adapters/forum.js",
-      "sha256": "53048bcf7433e4670ce312bfd5f043e7da0c889dd5ffea7e14e3437ab633ca62",
-      "sizeBytes": 7378,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forum.js?v=53048bcf7433",
+      "sha256": "6bfb7727b8971a9685565991c2821fa06a1a811528a5e510dea9c6ad5d8c1175",
+      "sizeBytes": 7700,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forum.js?v=6bfb7727b897",
       "domains": [
         "lihkg.com",
         "hkgolden.com",
@@ -65,9 +65,9 @@
     {
       "id": "forem",
       "file": "rs-adapters/forem.js",
-      "sha256": "318ccb729b49e3c70a538c4c82eded716c94262c9efcc850f7e9821392bc66bd",
-      "sizeBytes": 6676,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forem.js?v=318ccb729b49",
+      "sha256": "2b01d44dcc8b8bc8f8de138c606dff28d2d07b29cda6aaa87828532c172a6988",
+      "sizeBytes": 8665,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forem.js?v=2b01d44dcc8b",
       "domains": [
         "dev.to"
       ],
@@ -110,9 +110,9 @@
     {
       "id": "bluesky",
       "file": "rs-adapters/bluesky.js",
-      "sha256": "b32c04bdc7cfb5f47d2381ffc00f1efad469a6404a0e254e694cde5d4e5a0116",
-      "sizeBytes": 3947,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/bluesky.js?v=b32c04bdc7cf",
+      "sha256": "e0a1f6a925fe66f9caaf9f55223c618ad1b756473556fec5da8d54dc3699fa2b",
+      "sizeBytes": 4126,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/bluesky.js?v=e0a1f6a925fe",
       "domains": [
         "bsky.app"
       ],
@@ -122,9 +122,9 @@
     {
       "id": "x",
       "file": "rs-adapters/x.js",
-      "sha256": "ee2ed69c8b87b4f8be653da1a917022811ecea11506ce1575925723eeea779d2",
-      "sizeBytes": 7741,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/x.js?v=ee2ed69c8b87",
+      "sha256": "ed2e6d6e194527f04cee6b4d38e6dfe4fb388284dfe62cc585527c7615e55d9f",
+      "sizeBytes": 9164,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/x.js?v=ed2e6d6e1945",
       "domains": [
         "x.com",
         "twitter.com"
@@ -137,9 +137,9 @@
     {
       "id": "threads",
       "file": "rs-adapters/threads.js",
-      "sha256": "37b9cbe5ee8b2aa145c05e6fb5dce95ebb07d68bbf5d0fa8b697ed6925c6ed9b",
-      "sizeBytes": 3651,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/threads.js?v=37b9cbe5ee8b",
+      "sha256": "ace8b1fbbadf5be1c6d6659a70b33c295b9f7791db744b3405ba1adaf9c5dba6",
+      "sizeBytes": 3694,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/threads.js?v=ace8b1fbbadf",
       "domains": [
         "threads.net",
         "threads.com"
@@ -148,7 +148,7 @@
       "alwaysLoad": false
     }
   ],
-  "publishedAt": "2026-12-15T05:59:45.359Z",
+  "publishedAt": "2026-12-19T11:52:30.601Z",
   "updates": [
     {
       "versionCode": 1,
@@ -156,7 +156,7 @@
       "includesGateFixes": false,
       "domains": [],
       "summary": "Updated extraction rules",
-      "publishedAtMs": 1797314385359
+      "publishedAtMs": 1797681150601
     }
   ]
 }
