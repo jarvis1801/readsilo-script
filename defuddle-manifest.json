@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "versionCode": 1,
-  "version": "0.19.13-1",
+  "versionCode": 45,
+  "version": "0.19.13-45",
   "upstreamDefuddleVersion": "0.19.13",
-  "minBridgeVersion": 2,
+  "minBridgeVersion": 3,
   "core": {
     "file": "defuddle.js",
     "sha256": "cc92f8e91ce48332d49dcc0a257b945ca6ab19c88d74c12cd7eebaf056bab1d2",
@@ -12,17 +12,17 @@
   },
   "extractor": {
     "file": "rs-extractor.js",
-    "sha256": "b9476566770a4b33887e43141a3f2e395c49d90d183c12ef338fc43e3b03922d",
-    "sizeBytes": 57127,
-    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-extractor.js?v=b9476566770a"
+    "sha256": "f32e10da93166a3c0b1f632296af5968abe6026d3bcaa906fdedfaaa9b3ae20f",
+    "sizeBytes": 82818,
+    "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-extractor.js?v=f32e10da9316"
   },
   "adapters": [
     {
       "id": "notion",
       "file": "rs-adapters/notion.js",
-      "sha256": "b390b24af1f0e4b6e41888fce31fecc2d9b70205f0dc31a7ca138670c0430a23",
-      "sizeBytes": 19888,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/notion.js?v=b390b24af1f0",
+      "sha256": "224cb290575e0dd24fe2541fda5d7c348469bd09ab07076d2680ecf06f7c3629",
+      "sizeBytes": 20341,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/notion.js?v=224cb290575e",
       "domains": [
         "notion.site",
         "notion.so"
@@ -35,9 +35,9 @@
     {
       "id": "reddit",
       "file": "rs-adapters/reddit.js",
-      "sha256": "a16edb96ca19fe38fce35decaf2e2296640915e0759effaee1b531ae561cf4e1",
-      "sizeBytes": 11313,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/reddit.js?v=a16edb96ca19",
+      "sha256": "fe88cf850d33b1df12d16ed731adc55791f7f53f8f17aa96177a2572893acf17",
+      "sizeBytes": 14120,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/reddit.js?v=fe88cf850d33",
       "domains": [
         "reddit.com",
         "redd.it"
@@ -50,9 +50,9 @@
     {
       "id": "forum",
       "file": "rs-adapters/forum.js",
-      "sha256": "6bfb7727b8971a9685565991c2821fa06a1a811528a5e510dea9c6ad5d8c1175",
-      "sizeBytes": 7700,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forum.js?v=6bfb7727b897",
+      "sha256": "f8bd62a24a67cfa492d1328934bad0ba5e7a50414c7b63d0c50a2c72c69df166",
+      "sizeBytes": 8928,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forum.js?v=f8bd62a24a67",
       "domains": [
         "lihkg.com",
         "hkgolden.com",
@@ -65,9 +65,9 @@
     {
       "id": "forem",
       "file": "rs-adapters/forem.js",
-      "sha256": "2b01d44dcc8b8bc8f8de138c606dff28d2d07b29cda6aaa87828532c172a6988",
-      "sizeBytes": 8665,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forem.js?v=2b01d44dcc8b",
+      "sha256": "8e35ee06f44eafa3c900ec76c18f8efbf6b143397ee72186d3ae083e6d4f4503",
+      "sizeBytes": 7316,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/forem.js?v=8e35ee06f44e",
       "domains": [
         "dev.to"
       ],
@@ -79,25 +79,26 @@
     {
       "id": "substack",
       "file": "rs-adapters/substack.js",
-      "sha256": "310137582a3e00de1bfb04b320828c89947f15b757020b3c09007bae7226abb4",
-      "sizeBytes": 3258,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/substack.js?v=310137582a3e",
+      "sha256": "739717de964f0719722c0ecfb7eb12bca4185280707eb39b51120d478a057f36",
+      "sizeBytes": 34971,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/substack.js?v=739717de964f",
       "domains": [
         "substack.com"
       ],
       "domMarkers": [
         "meta[name='generator'][content*='Substack' i]",
         "link[href*='substackcdn.com']",
-        ".available-content .body.markup"
+        ".available-content .body.markup",
+        "[data-component-name='SubscribeWidget']"
       ],
       "alwaysLoad": false
     },
     {
       "id": "github",
       "file": "rs-adapters/github.js",
-      "sha256": "572e4dea476296ea3a4b0b483630eaf7dcbc75658cdc8ff56e3e9ff91b6e3231",
-      "sizeBytes": 5434,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/github.js?v=572e4dea4762",
+      "sha256": "df422c94cfb89553f4007c3efafbf1c130dd49940df0fbc9586947776ac8d9ad",
+      "sizeBytes": 6150,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/github.js?v=df422c94cfb8",
       "domains": [
         "github.com"
       ],
@@ -110,9 +111,9 @@
     {
       "id": "bluesky",
       "file": "rs-adapters/bluesky.js",
-      "sha256": "e0a1f6a925fe66f9caaf9f55223c618ad1b756473556fec5da8d54dc3699fa2b",
-      "sizeBytes": 4126,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/bluesky.js?v=e0a1f6a925fe",
+      "sha256": "e1de57fd12e97389cc917af556bff63f8c0c2ea0f9acbb1cb2d1afdc9283d085",
+      "sizeBytes": 10039,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/bluesky.js?v=e1de57fd12e9",
       "domains": [
         "bsky.app"
       ],
@@ -122,33 +123,84 @@
     {
       "id": "x",
       "file": "rs-adapters/x.js",
-      "sha256": "ed2e6d6e194527f04cee6b4d38e6dfe4fb388284dfe62cc585527c7615e55d9f",
-      "sizeBytes": 9164,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/x.js?v=ed2e6d6e1945",
+      "sha256": "0ceb3c64e66f9210ff91e7cc72eaddde03c21a36a0bbb0cfe2ba8d98017d604a",
+      "sizeBytes": 28867,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/x.js?v=0ceb3c64e66f",
       "domains": [
         "x.com",
         "twitter.com"
       ],
       "domMarkers": [
-        "article[data-testid='tweet']"
+        "article[data-testid='tweet']",
+        "[data-slot='embedded-tweet-frame']",
+        "div[role='article'][data-href*='/status/']"
       ],
       "alwaysLoad": false
     },
     {
       "id": "threads",
       "file": "rs-adapters/threads.js",
-      "sha256": "ace8b1fbbadf5be1c6d6659a70b33c295b9f7791db744b3405ba1adaf9c5dba6",
-      "sizeBytes": 3694,
-      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/threads.js?v=ace8b1fbbadf",
+      "sha256": "b191e5bc71df4963cf835b1d159b49110a4f4502215880f7a94842cd58c2ea51",
+      "sizeBytes": 49928,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/threads.js?v=b191e5bc71df",
       "domains": [
         "threads.net",
         "threads.com"
       ],
       "domMarkers": [],
       "alwaysLoad": false
+    },
+    {
+      "id": "hackernews",
+      "file": "rs-adapters/hackernews.js",
+      "sha256": "be01effbe8fa4a9dfda89dca5d900d693e371e621741e0d157d6a2a56d2d151f",
+      "sizeBytes": 16468,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/hackernews.js?v=be01effbe8fa",
+      "domains": [
+        "news.ycombinator.com"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
+    },
+    {
+      "id": "linkedin",
+      "file": "rs-adapters/linkedin.js",
+      "sha256": "3ae387e28cc5df2bd8f91a487ac43dab8f2980d9cee18625882a37d4605de6a1",
+      "sizeBytes": 22777,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/linkedin.js?v=3ae387e28cc5",
+      "domains": [
+        "linkedin.com"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
+    },
+    {
+      "id": "arxiv",
+      "file": "rs-adapters/arxiv.js",
+      "sha256": "425c754f1fcb68bd7ff867eddc4fbc0014dd8dca8629133545622db23a8fbd60",
+      "sizeBytes": 15884,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/arxiv.js?v=425c754f1fcb",
+      "domains": [
+        "arxiv.org",
+        "ar5iv.org"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
+    },
+    {
+      "id": "instagram",
+      "file": "rs-adapters/instagram.js",
+      "sha256": "be73ecd5c60dd0b3d39397011d396a262475696b839c5d56bda8baa6473592c6",
+      "sizeBytes": 48797,
+      "url": "https://raw.githubusercontent.com/jarvis1801/readsilo-script/main/rs-adapters/instagram.js?v=be73ecd5c60d",
+      "domains": [
+        "instagram.com"
+      ],
+      "domMarkers": [],
+      "alwaysLoad": false
     }
   ],
-  "publishedAt": "2026-12-19T11:52:30.601Z",
+  "publishedAt": "2026-12-29T02:59:56.705Z",
   "updates": [
     {
       "versionCode": 1,
@@ -157,6 +209,450 @@
       "domains": [],
       "summary": "Updated extraction rules",
       "publishedAtMs": 1797681150601
+    },
+    {
+      "versionCode": 2,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "substack.com"
+      ],
+      "summary": "Updated rules for substack.com",
+      "publishedAtMs": 1798166019158
+    },
+    {
+      "versionCode": 3,
+      "affectsAllDomains": true,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Updated utils.js",
+      "publishedAtMs": 1798166318059
+    },
+    {
+      "versionCode": 4,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "substack.com"
+      ],
+      "summary": "1",
+      "publishedAtMs": 1798167017805
+    },
+    {
+      "versionCode": 5,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "substack.com"
+      ],
+      "summary": "1",
+      "publishedAtMs": 1798167191192
+    },
+    {
+      "versionCode": 6,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "substack.com"
+      ],
+      "summary": "Updated rules for substack.com",
+      "publishedAtMs": 1798167522629
+    },
+    {
+      "versionCode": 7,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "x.com",
+        "twitter.com"
+      ],
+      "summary": "Updated rules for x.com, twitter.com",
+      "publishedAtMs": 1798179254190
+    },
+    {
+      "versionCode": 8,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798180950346
+    },
+    {
+      "versionCode": 9,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798181084053
+    },
+    {
+      "versionCode": 10,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "news.ycombinator.com"
+      ],
+      "summary": "Updated rules for news.ycombinator.com",
+      "publishedAtMs": 1798181485230
+    },
+    {
+      "versionCode": 11,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "linkedin.com"
+      ],
+      "summary": "1",
+      "publishedAtMs": 1798182228359
+    },
+    {
+      "versionCode": 12,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "linkedin.com"
+      ],
+      "summary": "Updated rules for linkedin.com",
+      "publishedAtMs": 1798182550617
+    },
+    {
+      "versionCode": 13,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "arxiv.org",
+        "ar5iv.org"
+      ],
+      "summary": "Updated rules for arxiv.org, ar5iv.org",
+      "publishedAtMs": 1798183932680
+    },
+    {
+      "versionCode": 14,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "arxiv.org",
+        "ar5iv.org"
+      ],
+      "summary": "Updated rules for arxiv.org, ar5iv.org",
+      "publishedAtMs": 1798185235326
+    },
+    {
+      "versionCode": 15,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated reveal.js, gates-and-nsfw.js",
+      "publishedAtMs": 1798205842062
+    },
+    {
+      "versionCode": 16,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated reveal.js, gates-and-nsfw.js, main.js",
+      "publishedAtMs": 1798268077082
+    },
+    {
+      "versionCode": 17,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1798268743552
+    },
+    {
+      "versionCode": 18,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "reddit.com",
+        "redd.it",
+        "lihkg.com",
+        "hkgolden.com",
+        "discuss.com.hk",
+        "uwants.com",
+        "dev.to",
+        "substack.com",
+        "github.com",
+        "bsky.app",
+        "x.com",
+        "twitter.com",
+        "threads.net",
+        "threads.com",
+        "news.ycombinator.com",
+        "linkedin.com",
+        "arxiv.org",
+        "ar5iv.org"
+      ],
+      "summary": "Updated rules for reddit.com, redd.it, lihkg.com, hkgolden.com, discuss.com.hk, uwants.com, dev.to, substack.com, github.com, bsky.app, x.com, twitter.com, threads.net, threads.com, news.ycombinator.com, linkedin.com, arxiv.org, ar5iv.org",
+      "publishedAtMs": 1798269181881
+    },
+    {
+      "versionCode": 19,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated gates-and-nsfw.js, adapters-threads.js, adapters-hackernews.js",
+      "publishedAtMs": 1798281965346
+    },
+    {
+      "versionCode": 20,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1798290076309
+    },
+    {
+      "versionCode": 21,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "notion.site",
+        "notion.so",
+        "github.com"
+      ],
+      "summary": "Updated rules for notion.site, notion.so, github.com",
+      "publishedAtMs": 1798290993461
+    },
+    {
+      "versionCode": 22,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated gates-and-nsfw.js",
+      "publishedAtMs": 1798301256266
+    },
+    {
+      "versionCode": 23,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated utils.js, gates-and-nsfw.js, main.js",
+      "publishedAtMs": 1798340989155
+    },
+    {
+      "versionCode": 24,
+      "affectsAllDomains": true,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1798341776215
+    },
+    {
+      "versionCode": 25,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "reddit.com",
+        "redd.it",
+        "github.com",
+        "bsky.app",
+        "arxiv.org",
+        "ar5iv.org"
+      ],
+      "summary": "Updated rules for reddit.com, redd.it, github.com, bsky.app, arxiv.org, ar5iv.org",
+      "publishedAtMs": 1798342008731
+    },
+    {
+      "versionCode": 26,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1798359771996
+    },
+    {
+      "versionCode": 27,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1798378608101
+    },
+    {
+      "versionCode": 28,
+      "affectsAllDomains": true,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1798379221989
+    },
+    {
+      "versionCode": 29,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated gates-and-nsfw.js",
+      "publishedAtMs": 1798425887311
+    },
+    {
+      "versionCode": 30,
+      "affectsAllDomains": true,
+      "includesGateFixes": true,
+      "domains": [],
+      "summary": "Updated utils.js, gates-and-nsfw.js",
+      "publishedAtMs": 1798429825403
+    },
+    {
+      "versionCode": 31,
+      "affectsAllDomains": true,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Updated extraction rules",
+      "publishedAtMs": 1798430833650
+    },
+    {
+      "versionCode": 32,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798437088412
+    },
+    {
+      "versionCode": 33,
+      "affectsAllDomains": true,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Updated main.js",
+      "publishedAtMs": 1798437857788
+    },
+    {
+      "versionCode": 34,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798447149647
+    },
+    {
+      "versionCode": 35,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798447456788
+    },
+    {
+      "versionCode": 36,
+      "affectsAllDomains": true,
+      "includesGateFixes": false,
+      "domains": [],
+      "summary": "Updated main.js",
+      "publishedAtMs": 1798447923577
+    },
+    {
+      "versionCode": 37,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798448302096
+    },
+    {
+      "versionCode": 38,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798448520467
+    },
+    {
+      "versionCode": 39,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798448966650
+    },
+    {
+      "versionCode": 40,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798449766774
+    },
+    {
+      "versionCode": 41,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798450046553
+    },
+    {
+      "versionCode": 42,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "threads.net",
+        "threads.com"
+      ],
+      "summary": "Updated rules for threads.net, threads.com",
+      "publishedAtMs": 1798450300237
+    },
+    {
+      "versionCode": 43,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "instagram.com"
+      ],
+      "summary": "Updated rules for instagram.com",
+      "publishedAtMs": 1798512829393
+    },
+    {
+      "versionCode": 44,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "instagram.com"
+      ],
+      "summary": "Updated rules for instagram.com",
+      "publishedAtMs": 1798513005692
+    },
+    {
+      "versionCode": 45,
+      "affectsAllDomains": false,
+      "includesGateFixes": false,
+      "domains": [
+        "instagram.com"
+      ],
+      "summary": "Updated rules for instagram.com",
+      "publishedAtMs": 1798513196705
     }
   ]
 }
